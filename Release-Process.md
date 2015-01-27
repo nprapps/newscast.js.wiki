@@ -4,4 +4,3 @@
 * `git tag -a x.y.z; git push --tags`
 * `npm publish`
 * Iterate version number in files listed above.
-* Merge final changes in `gh-pages` branch.
