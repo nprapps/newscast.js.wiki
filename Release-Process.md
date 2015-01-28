@@ -3,5 +3,5 @@
 * Run `grunt concat uglify` to generate new versions in `dist/`
 * `git tag -a x.y.z; git push --tags`
 * `npm publish`
-* Run `s3cmd put --add-header="Cache-Control:no-cache" --recursive --acl-public src examples s3://apps.npr.org/newscast/` to update published examples
+* Run `s3cmd put --add-header="Cache-Control:no-cache" --recursive --acl-public api src examples s3://apps.npr.org/newscast/` to update published examples
 * Iterate version number in files listed above.
